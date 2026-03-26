@@ -1,0 +1,160 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Background */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: white;
+}
+
+/* Main Container */
+.heading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+/* Heading */
+.heading h1 {
+    font-size: clamp(30px, 5vw, 60px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #40c9ff;
+    padding-bottom: 10px;
+}
+
+/* Card */
+.card {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Input Section */
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+/* Input */
+.input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    background: #1e1e1e;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #40c9ff;
+    box-shadow: 0 0 10px #40c9ff55;
+}
+
+/* Buttons */
+.input-section button {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(45deg, #40c9ff, #e81cff);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.input-section button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #40c9ff55;
+}
+
+/* List Container */
+.list-container {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+/* Scrollbar Styling */
+.list-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.list-container::-webkit-scrollbar-thumb {
+    background: #40c9ff;
+    border-radius: 10px;
+}
+
+/* List Items */
+#listitem {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#listitem li {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+#listitem li:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* List Buttons */
+#listitem li button {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    background: #ff4d4d;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+#listitem li button:hover {
+    background: #ff1a1a;
+}
+
+/* Hide Edit Button Initially */
+.ed {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+}
